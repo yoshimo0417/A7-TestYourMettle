@@ -3,8 +3,6 @@ SUPPORT ~http://www.shsforums.net/forum/666-test-your-mettle-ee/~
 VERSION ~1.6~
 
 ALWAYS
-  // required because of non-standard BACKUP path
-  OUTER_TEXT_SPRINT MOD_FOLDER ~A7-TestYourMettle~
   // root folder for mutable data
   OUTER_TEXT_SPRINT WORK_FOLDER ~weidu_external~
 
@@ -15,8 +13,10 @@ ALWAYS
 END
 
 README ~A7-TestYourMettle/readme/readme-%LANGUAGE%.html~
+       ~A7-TestYourMettle/readme/readme-%LANGUAGE%.pdf~
        ~A7-TestYourMettle/readme/readme-%LANGUAGE%.txt~
        ~A7-TestYourMettle/readme/readme.html~
+       ~A7-TestYourMettle/readme/readme.pdf~
        ~A7-TestYourMettle/readme/readme.txt~
 
 LANGUAGE ~English~
@@ -47,6 +47,12 @@ LANGUAGE ~Simplified Chinese (translation: yoshimo0417)~
          ~A7-TestYourMettle/languages/english/mod.tra~
          ~A7-TestYourMettle/languages/schinese/setup.tra~
          ~A7-TestYourMettle/languages/schinese/mod.tra~
+LANGUAGE ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~
+         ~polish~
+         ~A7-TestYourMettle/languages/english/setup.tra~
+         ~A7-TestYourMettle/languages/english/mod.tra~
+         ~A7-TestYourMettle/languages/polish/setup.tra~
+         ~A7-TestYourMettle/languages/polish/mod.tra~
 
 
 BEGIN @1  // Test Your Mettle!
